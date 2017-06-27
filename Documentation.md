@@ -1,5 +1,5 @@
 ## Framework Documentation
-* Product Manual  [PDF]
+* Product Manual  [PDF](TuscaroraProductManual-1.0.pdf)
 * Developers Manual 2.0 [PDF]
 * Framework API 2.0 [PDF]
 

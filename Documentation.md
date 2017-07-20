@@ -7,5 +7,5 @@
 
 ## Related Publications
 * [Technical Book] Scaling Mobile Ad Hoc Networks: Alternate Semantics for Local Routing Combined with Leveraging Small Amounts of Global Capacity [PDF](https://samraksh.com/files/learning/Far%20Out%20Networking%20-%20Ad%20Hoc%20Mobility%20Patterns.pdf)
-* [Journal Publication] [Census: fast, scalable and robust data aggregation in MANETs] (https://link.springer.com/article/10.1007%2Fs11276-017-1452-y), in Wireless Networks, pp 1-18, Feb 2017.
+* [Journal Publication] [Census: fast, scalable and robust data aggregation in MANETs](https://link.springer.com/article/10.1007%2Fs11276-017-1452-y), in Wireless Networks, pp 1-18, Feb 2017.
 * [Journal Publication] [On the Repair Time Scaling Wall for MANETs](http://ieeexplore.ieee.org/document/7478004/),  IEEE Communications Letters, Vol 20 Issue 8, May 2016. 

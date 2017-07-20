@@ -56,7 +56,7 @@ tests available.
 
 # Executing Tuscarora tests
 
-The ‘runOrDebug.sh’ in the root directory is the primary script to execute the modules and tests
-under framework. The script cleans, builds, runs and collects the output for the ’test-name’ speci-
+The ‘orchestrate.sh’ in the root directory is the primary script to execute the modules and tests
+under framework. The script cleans, builds, runs and collects the output for the 'test-name' speci-
 fied. Run the script without parameters for information on supported options. Run the script with
 the test-name and ‘-h’ option to get test-specific help

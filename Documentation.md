@@ -1,8 +1,9 @@
 ## Framework Documentation
-* Product Manual  [PDF](TuscaroraProductManual-1.0.pdf)
 * Developers Manual 2.0 [PDF](TuscaroraDevelopersManual-2.0.pdf)
+* Product Manual  [PDF](TuscaroraProductManual-1.0.pdf)
 * Framework API 2.1 [PDF](TuscaroraAPIDocument-2.1.pdf)
 * Ns3 SLIM (Synchronous Lightweight Interference Model) MAC Manual [PDF](SlimWaveformUserManual-1.2.pdf)
+* Getting Started: [Video Tutorial](https://vimeo.com/226361145)
 
 
 ## Related Publications

@@ -1,6 +1,8 @@
 # Overview
 
-Tuscarora is a framework for developing highly scalable and portable networking patterns and applications. It can used in along with the ns3 networking simulator to do simulations or standalone on a most compute devices to deploy and test algorithms. It is both highly portable and scalable, written from scratch in C++, with very little library dependencies. All one needs is a GCC compiler (although, it might be possible to compile it with other non-gcc C++ compilers, it has not been tried so far). Please refer to documentation page for more information.
+Tuscarora is a framework for developing highly scalable and portable Network Patterns (NP) and applications. The Framework serves as the narrow waist of the system, decoupling the Application Layer and the Network Patterns from the underlying radio and hardware platform, enabling portability, scalability and extensibility. Tuscarora was partly funded by DARPA.
+
+It can used deployed standalone on most compute devices or along with the ns3 network simulator. It is written from scratch in C++, with very little library dependencies. All one needs is a C++ compiler. Please refer to documentation page for more information.
 
 # Installation
 
